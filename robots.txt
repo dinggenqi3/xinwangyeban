@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dinggenqi3.github.io/xinwangyeban/sitemap.xml
